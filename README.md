@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Leon
 
+> *Just for fun.*
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
