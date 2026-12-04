@@ -1,4 +1,4 @@
-# 👋 Hi, 我叫 Leon
+# 👋 Hi, I'm Leon
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
