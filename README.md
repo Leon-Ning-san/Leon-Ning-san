@@ -1,7 +1,15 @@
 # 👋 Hi, I'm Leon
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="Leon's GitHub Stats" src="./assets/stats-dark.svg" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="Leon's GitHub Stats" src="./assets/stats-dark.svg" height="195" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mascot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mascot-light.svg" />
+    <img alt="Rei & Tux" src="./assets/mascot-dark.svg" height="195" />
+  </picture>
+</p>
