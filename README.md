@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Leon
 
-> *Just for fun.*
+> *Just For Fun.*
 
 <p>
   <picture>
