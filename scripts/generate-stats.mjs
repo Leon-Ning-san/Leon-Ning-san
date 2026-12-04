@@ -53,7 +53,7 @@ async function fetchStats() {
         closedIssues: issues(states: CLOSED) { totalCount }
         repositories(first: 100, ownerAffiliations: OWNER, orderBy: { direction: DESC, field: STARGAZERS }) {
           nodes {
-            stargazers { totalCount }
+            stargazerCount
           }
           pageInfo {
             hasNextPage
@@ -68,7 +68,7 @@ async function fetchStats() {
   const user = data.user;
   if (!user) throw new Error(`User not found: ${USERNAME}`);
 
-  let totalStars = user.repositories.nodes.reduce((sum, r) => sum + (r.stargazers?.totalCount || 0), 0);
+  let totalStars = user.repositories.nodes.reduce((sum, r) => sum + (r.stargazerCount || 0), 0);
   let hasNext = user.repositories.pageInfo.hasNextPage;
   let after = user.repositories.pageInfo.endCursor;
 
@@ -77,7 +77,7 @@ async function fetchStats() {
       query($login: String!, $after: String!) {
         user(login: $login) {
           repositories(first: 100, ownerAffiliations: OWNER, after: $after, orderBy: { direction: DESC, field: STARGAZERS }) {
-            nodes { stargazers { totalCount } }
+            nodes { stargazerCount }
             pageInfo { hasNextPage endCursor }
           }
         }
@@ -85,7 +85,7 @@ async function fetchStats() {
     `;
     const page = await graphql(pageQuery, { login: USERNAME, after });
     const repos = page.user.repositories;
-    totalStars += repos.nodes.reduce((sum, r) => sum + (r.stargazers?.totalCount || 0), 0);
+    totalStars += repos.nodes.reduce((sum, r) => sum + (r.stargazerCount || 0), 0);
     hasNext = repos.pageInfo.hasNextPage;
     after = repos.pageInfo.endCursor;
   }
