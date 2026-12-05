@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Leon
 
-> *Just For Fun.*
+> *Just For Fun.No Judge.*
 
 <p>
   <picture>
