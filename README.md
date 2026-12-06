@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Leon
 
-> *Just For Fun,No Judge.行于乐，勿要苛刻。🐱😿😿:    我心自由。（*
+> *Just For Fun,No Judge.行于乐，勿要苛刻。🐱😿😿:    我心自由。FREEDOM:（*
 
 <p>
   <picture>
