@@ -1,4 +1,4 @@
-# 🐱Hola, I'm Leon
+# 🐱Hola, I'm Leon,can we be friend.
 
 > *Just For Fun,No Judge.行于乐，勿要苛刻。🐱😿😿:    我心自由。FREEDOM:（*
 
