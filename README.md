@@ -1,6 +1,6 @@
 # 🐱Hola, I'm Leon,can we be friend.
 
-> *Just For Fun,No Judge.行于乐，勿要苛刻。🐱😿😿:    我心自由。FREEDOM:（*
+> *Just For Fun🐱我心自由。FREEDOM:（*
 
 <p>
   <picture>
