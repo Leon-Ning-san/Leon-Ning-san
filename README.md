@@ -1,4 +1,4 @@
-# 🐱Hola, I'm Leon,can we be friend.
+# 🐱Hola,Soy Leon, ¿podemos ser amigos?
 
 > *Just For Fun🐱我心自由。FREEDOM:（*
 
