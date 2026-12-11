@@ -1,6 +1,6 @@
 <svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId">
   <title id="titleId">Leon's GitHub Stats, Rank: A+</title>
-  <desc id="descId">Total Stars Earned: 221, Total Commits (2026): 211, Total PRs: 1, Total Issues: 3, Contributed to (last year): 3</desc>
+  <desc id="descId">Total Stars Earned: 225, Total Commits (2026): 212, Total PRs: 1, Total Issues: 3, Contributed to (last year): 3</desc>
   <style>
     .header {
       font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -30,7 +30,7 @@
     .rank-circle {
       stroke: #d0d7de;
       stroke-dasharray: 251.33;
-      stroke-dashoffset: 126.7666;
+      stroke-dashoffset: 126.3004;
       fill: none;
       stroke-width: 6;
       stroke-linecap: round;
@@ -58,13 +58,13 @@
       <g transform="translate(0, 0)">
         <g class="stagger" style="animation-delay: 450ms" transform="translate(25, 0)">
           <text class="stat bold" y="12.5">Total Stars Earned:</text>
-          <text class="stat bold" x="199.01" y="12.5" data-testid="stars">221</text>
+          <text class="stat bold" x="199.01" y="12.5" data-testid="stars">225</text>
         </g>
       </g>
       <g transform="translate(0, 25)">
         <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
           <text class="stat bold" y="12.5">Total Commits (2026):</text>
-          <text class="stat bold" x="199.01" y="12.5" data-testid="commits">211</text>
+          <text class="stat bold" x="199.01" y="12.5" data-testid="commits">212</text>
         </g>
       </g>
       <g transform="translate(0, 50)">
