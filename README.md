@@ -12,6 +12,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/mascot-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/mascot-light.svg" />
-    <img alt="Rei & Tux" src="./assets/mascot-dark.svg" height="195" />
+    <img alt="Leon's Mascot" src="./assets/mascot-dark.svg" height="195" />
   </picture>
 </p>
