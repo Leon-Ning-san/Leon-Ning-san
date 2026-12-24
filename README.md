@@ -1,4 +1,6 @@
-https://github.com/user-attachments/assets/9fe503a9-630b-4b0f-ba85-ec5b78fd6173
+<p align="center">
+  <img src="./assets/pinned.webp" alt="Leon" width="100%" />
+</p>
 
 # 🐱Hola,Soy Leon, ¿podemos ser amigos?
 
