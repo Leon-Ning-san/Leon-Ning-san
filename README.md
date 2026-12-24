@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/18326475-7524-47ff-addd-74a9c701d247
+https://github.com/user-attachments/assets/9fe503a9-630b-4b0f-ba85-ec5b78fd6173
 
 # 🐱Hola,Soy Leon, ¿podemos ser amigos?
 
